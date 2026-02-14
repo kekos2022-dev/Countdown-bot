@@ -1,0 +1,24 @@
+# 飞书倒计时机器人配置文件
+
+# 飞书自定义机器人 Webhook 地址
+webhook_url: "https://open.larksuite.com/open-apis/bot/v2/hook/9b50b4db-abc3-441c-b0d4-966e4710934c"
+
+# 每日推送时间（24小时制）
+push_time: "00:00"
+
+# 时区
+timezone: "Asia/Shanghai"
+
+# 倒计时目标列表
+countdowns:
+  - name: "赚到1e"
+    date: "2028-07-07"
+    icon: "rocket"
+    total_days: 900      # 总周期天数，用于进度条计算
+
+  # 添加更多目标，格式如下：
+  # - name: "目标名称"
+  #   date: "YYYY-MM-DD"
+  #   icon: "图标名称"
+  #   total_days: 100    # 总周期天数（可选，默认100）
+  #   可选图标: fire, rocket, star, target, flag
